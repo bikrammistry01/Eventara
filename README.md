@@ -144,7 +144,7 @@ eventara/
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/vivekKumarSingh4545/eventara.git
+git clone https://github.com/bikrammistry01/Eventara.git
 cd eventara
 ```
 
@@ -224,18 +224,6 @@ This project strengthened understanding of:
 
 ---
 
-# 👨‍💻 Author
-
-### Vivek Kumar Singh
-Full-Stack Development • Concurrency & Real-Time Systems • Payment Integration
-
-## 🔗 Connect With Me
-
-- **GitHub:** https://github.com/vivekKumarSingh4545
-- **LinkedIn:** https://linkedin.com/in/vivekkumarsingh4545
-- **Portfolio:** https://vivekkumarsingh.vercel.app
-
----
 
 # 📜 License
 
@@ -246,3 +234,5 @@ This project is licensed under the MIT License.
 ## ⭐ Support
 
 If you found this project interesting, consider giving it a star — it helps and motivates further development.
+
+# Eventara
